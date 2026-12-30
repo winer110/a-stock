@@ -1,0 +1,1802 @@
+[
+  {
+    "code": "301053",
+    "name": "远信工业",
+    "changepercent": 20.017,
+    "trade": 28.54
+  },
+  {
+    "code": "300779",
+    "name": "惠城环保",
+    "changepercent": 20.007,
+    "trade": 32.39
+  },
+  {
+    "code": "301292",
+    "name": "海科新源",
+    "changepercent": 19.989,
+    "trade": 45.32
+  },
+  {
+    "code": "300374",
+    "name": "中铁装配",
+    "changepercent": 17.305,
+    "trade": 8.88
+  },
+  {
+    "code": "688066",
+    "name": "*ST航图",
+    "changepercent": 16.25,
+    "trade": 0.93
+  },
+  {
+    "code": "300027",
+    "name": "ST华谊",
+    "changepercent": 15.73,
+    "trade": 1.03
+  },
+  {
+    "code": "300340",
+    "name": "科恒股份",
+    "changepercent": 14.767,
+    "trade": 9.87
+  },
+  {
+    "code": "920122",
+    "name": "中纺标",
+    "changepercent": 13.124,
+    "trade": 20.86
+  },
+  {
+    "code": "688489",
+    "name": "三未信安",
+    "changepercent": 10.799,
+    "trade": 65.15
+  },
+  {
+    "code": "688033",
+    "name": "*ST天宜",
+    "changepercent": 10.628,
+    "trade": 2.29
+  },
+  {
+    "code": "600491",
+    "name": "ST龙元",
+    "changepercent": 10.476,
+    "trade": 1.16
+  },
+  {
+    "code": "600187",
+    "name": "*ST国中",
+    "changepercent": 10.448,
+    "trade": 0.74
+  },
+  {
+    "code": "002482",
+    "name": "广田集团",
+    "changepercent": 10.435,
+    "trade": 1.27
+  },
+  {
+    "code": "002547",
+    "name": "*ST春兴",
+    "changepercent": 10.294,
+    "trade": 1.5
+  },
+  {
+    "code": "600881",
+    "name": "亚泰集团",
+    "changepercent": 10.169,
+    "trade": 1.3
+  },
+  {
+    "code": "000839",
+    "name": "国安股份",
+    "changepercent": 10.169,
+    "trade": 2.6
+  },
+  {
+    "code": "000402",
+    "name": "金 融 街",
+    "changepercent": 10.119,
+    "trade": 1.85
+  },
+  {
+    "code": "601068",
+    "name": "中铝国际",
+    "changepercent": 10.084,
+    "trade": 3.93
+  },
+  {
+    "code": "605366",
+    "name": "宏柏新材",
+    "changepercent": 10.055,
+    "trade": 7.99
+  },
+  {
+    "code": "002543",
+    "name": "万和电气",
+    "changepercent": 10.05,
+    "trade": 6.57
+  },
+  {
+    "code": "002972",
+    "name": "科安达",
+    "changepercent": 10.05,
+    "trade": 10.95
+  },
+  {
+    "code": "002116",
+    "name": "中国海诚",
+    "changepercent": 10.049,
+    "trade": 6.68
+  },
+  {
+    "code": "603876",
+    "name": "鼎胜新材",
+    "changepercent": 10.045,
+    "trade": 12.27
+  },
+  {
+    "code": "600665",
+    "name": "天地源",
+    "changepercent": 10.036,
+    "trade": 3.07
+  },
+  {
+    "code": "002105",
+    "name": "信隆健康",
+    "changepercent": 10.022,
+    "trade": 5.05
+  },
+  {
+    "code": "002912",
+    "name": "中新赛克",
+    "changepercent": 10.019,
+    "trade": 28.44
+  },
+  {
+    "code": "003029",
+    "name": "吉大正元",
+    "changepercent": 10.015,
+    "trade": 28.56
+  },
+  {
+    "code": "603026",
+    "name": "石大胜华",
+    "changepercent": 10.011,
+    "trade": 48.35
+  },
+  {
+    "code": "603429",
+    "name": "*ST集友",
+    "changepercent": 10.0,
+    "trade": 5.61
+  },
+  {
+    "code": "603458",
+    "name": "勘设股份",
+    "changepercent": 10.0,
+    "trade": 7.04
+  },
+  {
+    "code": "603906",
+    "name": "龙蟠科技",
+    "changepercent": 10.0,
+    "trade": 17.05
+  },
+  {
+    "code": "000151",
+    "name": "中成股份",
+    "changepercent": 10.0,
+    "trade": 9.13
+  },
+  {
+    "code": "001306",
+    "name": "夏厦精密",
+    "changepercent": 10.0,
+    "trade": 71.28
+  },
+  {
+    "code": "600850",
+    "name": "电科数字",
+    "changepercent": 9.994,
+    "trade": 16.95
+  },
+  {
+    "code": "002474",
+    "name": "榕基软件",
+    "changepercent": 9.986,
+    "trade": 7.6
+  },
+  {
+    "code": "002805",
+    "name": "丰元股份",
+    "changepercent": 9.975,
+    "trade": 13.45
+  },
+  {
+    "code": "000590",
+    "name": "古汉医药",
+    "changepercent": 9.946,
+    "trade": 8.07
+  },
+  {
+    "code": "600241",
+    "name": "时代万恒",
+    "changepercent": 9.942,
+    "trade": 7.63
+  },
+  {
+    "code": "002528",
+    "name": "*ST英飞",
+    "changepercent": 9.906,
+    "trade": 4.66
+  },
+  {
+    "code": "002306",
+    "name": "ST云网",
+    "changepercent": 9.877,
+    "trade": 0.89
+  },
+  {
+    "code": "600654",
+    "name": "中安科",
+    "changepercent": 9.864,
+    "trade": 3.23
+  },
+  {
+    "code": "300557",
+    "name": "理工光科",
+    "changepercent": 9.168,
+    "trade": 19.29
+  },
+  {
+    "code": "605318",
+    "name": "法狮龙",
+    "changepercent": 9.061,
+    "trade": 93.4
+  },
+  {
+    "code": "688353",
+    "name": "华盛锂电",
+    "changepercent": 9.031,
+    "trade": 62.9
+  },
+  {
+    "code": "300214",
+    "name": "日科化学",
+    "changepercent": 8.857,
+    "trade": 6.76
+  },
+  {
+    "code": "920978",
+    "name": "开特股份",
+    "changepercent": 8.702,
+    "trade": 21.11
+  },
+  {
+    "code": "000610",
+    "name": "*ST西旅",
+    "changepercent": 8.426,
+    "trade": 6.82
+  },
+  {
+    "code": "000721",
+    "name": "西安饮食",
+    "changepercent": 8.304,
+    "trade": 9.39
+  },
+  {
+    "code": "603577",
+    "name": "汇金通",
+    "changepercent": 8.044,
+    "trade": 7.79
+  },
+  {
+    "code": "300370",
+    "name": "安控科技",
+    "changepercent": 7.821,
+    "trade": 1.93
+  },
+  {
+    "code": "002812",
+    "name": "恩捷股份",
+    "changepercent": 7.751,
+    "trade": 42.4
+  },
+  {
+    "code": "002439",
+    "name": "启明星辰",
+    "changepercent": 7.696,
+    "trade": 20.85
+  },
+  {
+    "code": "300073",
+    "name": "当升科技",
+    "changepercent": 7.497,
+    "trade": 35.13
+  },
+  {
+    "code": "688292",
+    "name": "浩瀚深度",
+    "changepercent": 7.385,
+    "trade": 19.92
+  },
+  {
+    "code": "002734",
+    "name": "利民股份",
+    "changepercent": 7.375,
+    "trade": 10.92
+  },
+  {
+    "code": "301513",
+    "name": "尚水智能",
+    "changepercent": 7.362,
+    "trade": 73.65
+  },
+  {
+    "code": "301165",
+    "name": "锐捷网络",
+    "changepercent": 7.281,
+    "trade": 80.6
+  },
+  {
+    "code": "920753",
+    "name": "天纺标",
+    "changepercent": 7.239,
+    "trade": 13.48
+  },
+  {
+    "code": "300606",
+    "name": "金太阳",
+    "changepercent": 7.179,
+    "trade": 29.26
+  },
+  {
+    "code": "002221",
+    "name": "东华能源",
+    "changepercent": 7.09,
+    "trade": 2.87
+  },
+  {
+    "code": "001257",
+    "name": "盛龙股份",
+    "changepercent": 6.973,
+    "trade": 18.41
+  },
+  {
+    "code": "301565",
+    "name": "中仑新材",
+    "changepercent": 6.957,
+    "trade": 14.76
+  },
+  {
+    "code": "003010",
+    "name": "若羽臣",
+    "changepercent": 6.726,
+    "trade": 28.88
+  },
+  {
+    "code": "605255",
+    "name": "天普股份",
+    "changepercent": 6.494,
+    "trade": 28.86
+  },
+  {
+    "code": "601106",
+    "name": "中国一重",
+    "changepercent": 6.13,
+    "trade": 2.77
+  },
+  {
+    "code": "300678",
+    "name": "中科信息",
+    "changepercent": 5.969,
+    "trade": 21.66
+  },
+  {
+    "code": "600026",
+    "name": "中远海能",
+    "changepercent": 5.949,
+    "trade": 18.7
+  },
+  {
+    "code": "002040",
+    "name": "南 京 港",
+    "changepercent": 5.827,
+    "trade": 7.81
+  },
+  {
+    "code": "601872",
+    "name": "招商轮船",
+    "changepercent": 5.768,
+    "trade": 16.87
+  },
+  {
+    "code": "920237",
+    "name": "力佳科技",
+    "changepercent": 5.742,
+    "trade": 11.05
+  },
+  {
+    "code": "688201",
+    "name": "ST信安",
+    "changepercent": 5.629,
+    "trade": 10.32
+  },
+  {
+    "code": "300769",
+    "name": "德方纳米",
+    "changepercent": 5.52,
+    "trade": 32.69
+  },
+  {
+    "code": "688665",
+    "name": "四方光电",
+    "changepercent": 5.329,
+    "trade": 43.09
+  },
+  {
+    "code": "300389",
+    "name": "艾比森",
+    "changepercent": 5.29,
+    "trade": 12.54
+  },
+  {
+    "code": "301058",
+    "name": "中粮科工",
+    "changepercent": 5.256,
+    "trade": 7.81
+  },
+  {
+    "code": "688030",
+    "name": "山石网科",
+    "changepercent": 5.247,
+    "trade": 23.47
+  },
+  {
+    "code": "603162",
+    "name": "海通发展",
+    "changepercent": 5.2,
+    "trade": 10.52
+  },
+  {
+    "code": "688275",
+    "name": "万润新能",
+    "changepercent": 5.154,
+    "trade": 42.44
+  },
+  {
+    "code": "300335",
+    "name": "迪森股份",
+    "changepercent": 5.036,
+    "trade": 4.38
+  },
+  {
+    "code": "002594",
+    "name": "比亚迪",
+    "changepercent": 4.945,
+    "trade": 77.67
+  },
+  {
+    "code": "688225",
+    "name": "亚信集团",
+    "changepercent": 4.806,
+    "trade": 20.28
+  },
+  {
+    "code": "000688",
+    "name": "国城矿业",
+    "changepercent": 4.746,
+    "trade": 18.76
+  },
+  {
+    "code": "301225",
+    "name": "恒勃股份",
+    "changepercent": 4.742,
+    "trade": 91.88
+  },
+  {
+    "code": "920522",
+    "name": "纳科诺尔",
+    "changepercent": 4.723,
+    "trade": 19.07
+  },
+  {
+    "code": "002822",
+    "name": "ST中装",
+    "changepercent": 4.608,
+    "trade": 2.27
+  },
+  {
+    "code": "000695",
+    "name": "滨海能源",
+    "changepercent": 4.537,
+    "trade": 10.83
+  },
+  {
+    "code": "002935",
+    "name": "天奥电子",
+    "changepercent": 4.49,
+    "trade": 16.29
+  },
+  {
+    "code": "300628",
+    "name": "亿联网络",
+    "changepercent": 4.473,
+    "trade": 47.88
+  },
+  {
+    "code": "603998",
+    "name": "方盛制药",
+    "changepercent": 4.462,
+    "trade": 11.94
+  },
+  {
+    "code": "605378",
+    "name": "野马电池",
+    "changepercent": 4.438,
+    "trade": 15.06
+  },
+  {
+    "code": "002899",
+    "name": "英派斯",
+    "changepercent": 4.381,
+    "trade": 17.87
+  },
+  {
+    "code": "002064",
+    "name": "华峰化学",
+    "changepercent": 4.372,
+    "trade": 9.55
+  },
+  {
+    "code": "688060",
+    "name": "云涌科技",
+    "changepercent": 4.309,
+    "trade": 38.73
+  },
+  {
+    "code": "002869",
+    "name": "金溢科技",
+    "changepercent": 4.287,
+    "trade": 13.38
+  },
+  {
+    "code": "603659",
+    "name": "璞泰来",
+    "changepercent": 4.278,
+    "trade": 18.77
+  },
+  {
+    "code": "002709",
+    "name": "天赐材料",
+    "changepercent": 4.266,
+    "trade": 24.93
+  },
+  {
+    "code": "600392",
+    "name": "盛和资源",
+    "changepercent": 4.248,
+    "trade": 17.18
+  },
+  {
+    "code": "300037",
+    "name": "新宙邦",
+    "changepercent": 4.233,
+    "trade": 49.74
+  },
+  {
+    "code": "002368",
+    "name": "太极股份",
+    "changepercent": 4.152,
+    "trade": 18.06
+  },
+  {
+    "code": "000717",
+    "name": "中南股份",
+    "changepercent": 4.118,
+    "trade": 1.77
+  },
+  {
+    "code": "002440",
+    "name": "闰土股份",
+    "changepercent": 4.08,
+    "trade": 10.97
+  },
+  {
+    "code": "300931",
+    "name": "通用电梯",
+    "changepercent": 4.076,
+    "trade": 10.98
+  },
+  {
+    "code": "600598",
+    "name": "北大荒",
+    "changepercent": 4.06,
+    "trade": 14.61
+  },
+  {
+    "code": "601233",
+    "name": "桐昆股份",
+    "changepercent": 3.928,
+    "trade": 20.11
+  },
+  {
+    "code": "300082",
+    "name": "奥克股份",
+    "changepercent": 3.896,
+    "trade": 6.4
+  },
+  {
+    "code": "603486",
+    "name": "科沃斯",
+    "changepercent": 3.893,
+    "trade": 55.51
+  },
+  {
+    "code": "920807",
+    "name": "奔朗新材",
+    "changepercent": 3.875,
+    "trade": 8.31
+  },
+  {
+    "code": "300750",
+    "name": "宁德时代",
+    "changepercent": 3.841,
+    "trade": 214.65
+  },
+  {
+    "code": "000951",
+    "name": "中国重汽",
+    "changepercent": 3.814,
+    "trade": 22.59
+  },
+  {
+    "code": "002035",
+    "name": "华帝股份",
+    "changepercent": 3.807,
+    "trade": 4.09
+  },
+  {
+    "code": "600512",
+    "name": "腾达建设",
+    "changepercent": 3.759,
+    "trade": 1.38
+  },
+  {
+    "code": "002708",
+    "name": "光洋股份",
+    "changepercent": 3.72,
+    "trade": 31.51
+  },
+  {
+    "code": "688795",
+    "name": "摩尔线程",
+    "changepercent": 3.641,
+    "trade": 332.5
+  },
+  {
+    "code": "920071",
+    "name": "金钛股份",
+    "changepercent": 3.628,
+    "trade": 16.28
+  },
+  {
+    "code": "301358",
+    "name": "湖南裕能",
+    "changepercent": 3.584,
+    "trade": 41.62
+  },
+  {
+    "code": "300014",
+    "name": "亿纬锂能",
+    "changepercent": 3.581,
+    "trade": 41.07
+  },
+  {
+    "code": "603225",
+    "name": "新凤鸣",
+    "changepercent": 3.562,
+    "trade": 15.99
+  },
+  {
+    "code": "301529",
+    "name": "福赛科技",
+    "changepercent": 3.515,
+    "trade": 215.0
+  },
+  {
+    "code": "300359",
+    "name": "全通教育",
+    "changepercent": 3.503,
+    "trade": 3.25
+  },
+  {
+    "code": "600239",
+    "name": "ST云城",
+    "changepercent": 3.409,
+    "trade": 0.91
+  },
+  {
+    "code": "601598",
+    "name": "中国外运",
+    "changepercent": 3.378,
+    "trade": 7.65
+  },
+  {
+    "code": "300461",
+    "name": "田中精机",
+    "changepercent": 3.289,
+    "trade": 61.86
+  },
+  {
+    "code": "002396",
+    "name": "星网锐捷",
+    "changepercent": 3.271,
+    "trade": 27.15
+  },
+  {
+    "code": "301325",
+    "name": "曼恩斯特",
+    "changepercent": 3.267,
+    "trade": 25.6
+  },
+  {
+    "code": "002058",
+    "name": "紫竹高科",
+    "changepercent": 3.201,
+    "trade": 23.21
+  },
+  {
+    "code": "600933",
+    "name": "爱柯迪",
+    "changepercent": 3.199,
+    "trade": 18.71
+  },
+  {
+    "code": "000596",
+    "name": "古井贡酒",
+    "changepercent": 3.173,
+    "trade": 107.3
+  },
+  {
+    "code": "603103",
+    "name": "横店影视",
+    "changepercent": 3.158,
+    "trade": 18.29
+  },
+  {
+    "code": "600660",
+    "name": "福耀玻璃",
+    "changepercent": 3.156,
+    "trade": 60.15
+  },
+  {
+    "code": "000736",
+    "name": "中交发展",
+    "changepercent": 3.099,
+    "trade": 3.66
+  },
+  {
+    "code": "000909",
+    "name": "*ST数源",
+    "changepercent": 3.093,
+    "trade": 5.0
+  },
+  {
+    "code": "000995",
+    "name": "皇台酒业",
+    "changepercent": 3.08,
+    "trade": 15.06
+  },
+  {
+    "code": "000593",
+    "name": "德龙汇能",
+    "changepercent": 3.049,
+    "trade": 19.94
+  },
+  {
+    "code": "002882",
+    "name": "金龙羽",
+    "changepercent": 3.048,
+    "trade": 21.64
+  },
+  {
+    "code": "688692",
+    "name": "达梦数据",
+    "changepercent": 3.023,
+    "trade": 211.99
+  },
+  {
+    "code": "920964",
+    "name": "润农节水",
+    "changepercent": 3.0,
+    "trade": 4.12
+  },
+  {
+    "code": "601611",
+    "name": "中国核建",
+    "changepercent": 2.999,
+    "trade": 8.93
+  },
+  {
+    "code": "601390",
+    "name": "中国中铁",
+    "changepercent": 2.995,
+    "trade": 4.47
+  },
+  {
+    "code": "688005",
+    "name": "容百科技",
+    "changepercent": 2.992,
+    "trade": 16.18
+  },
+  {
+    "code": "603369",
+    "name": "今世缘",
+    "changepercent": 2.977,
+    "trade": 33.9
+  },
+  {
+    "code": "301512",
+    "name": "智信精密",
+    "changepercent": 2.973,
+    "trade": 32.9
+  },
+  {
+    "code": "000069",
+    "name": "华侨城Ａ",
+    "changepercent": 2.97,
+    "trade": 1.04
+  },
+  {
+    "code": "300425",
+    "name": "中建环能",
+    "changepercent": 2.97,
+    "trade": 3.12
+  },
+  {
+    "code": "300390",
+    "name": "天华新能",
+    "changepercent": 2.966,
+    "trade": 31.59
+  },
+  {
+    "code": "300197",
+    "name": "节能铁汉",
+    "changepercent": 2.941,
+    "trade": 1.75
+  },
+  {
+    "code": "600518",
+    "name": "康美药业",
+    "changepercent": 2.913,
+    "trade": 1.06
+  },
+  {
+    "code": "601005",
+    "name": "重庆钢铁",
+    "changepercent": 2.913,
+    "trade": 1.06
+  },
+  {
+    "code": "300432",
+    "name": "富临精工",
+    "changepercent": 2.879,
+    "trade": 13.22
+  },
+  {
+    "code": "600019",
+    "name": "宝钢股份",
+    "changepercent": 2.867,
+    "trade": 6.1
+  },
+  {
+    "code": "001965",
+    "name": "招商公路",
+    "changepercent": 2.849,
+    "trade": 11.19
+  },
+  {
+    "code": "600511",
+    "name": "国药股份",
+    "changepercent": 2.842,
+    "trade": 30.4
+  },
+  {
+    "code": "000501",
+    "name": "武商集团",
+    "changepercent": 2.83,
+    "trade": 6.54
+  },
+  {
+    "code": "300380",
+    "name": "安硕信息",
+    "changepercent": 2.822,
+    "trade": 26.23
+  },
+  {
+    "code": "000708",
+    "name": "中信特钢",
+    "changepercent": 2.815,
+    "trade": 13.15
+  },
+  {
+    "code": "000938",
+    "name": "紫光股份",
+    "changepercent": 2.803,
+    "trade": 24.94
+  },
+  {
+    "code": "002078",
+    "name": "太阳纸业",
+    "changepercent": 2.794,
+    "trade": 15.45
+  },
+  {
+    "code": "002592",
+    "name": "ST八菱",
+    "changepercent": 2.79,
+    "trade": 4.79
+  },
+  {
+    "code": "601678",
+    "name": "滨化股份",
+    "changepercent": 2.765,
+    "trade": 4.46
+  },
+  {
+    "code": "688192",
+    "name": "迪哲医药",
+    "changepercent": 2.756,
+    "trade": 63.76
+  },
+  {
+    "code": "002212",
+    "name": "天融信",
+    "changepercent": 2.732,
+    "trade": 10.53
+  },
+  {
+    "code": "600809",
+    "name": "山西汾酒",
+    "changepercent": 2.69,
+    "trade": 159.17
+  },
+  {
+    "code": "601001",
+    "name": "晋控煤业",
+    "changepercent": 2.685,
+    "trade": 17.21
+  },
+  {
+    "code": "002003",
+    "name": "伟星股份",
+    "changepercent": 2.68,
+    "trade": 13.41
+  },
+  {
+    "code": "600152",
+    "name": "维科技术",
+    "changepercent": 2.647,
+    "trade": 6.98
+  },
+  {
+    "code": "601800",
+    "name": "中国交建",
+    "changepercent": 2.632,
+    "trade": 6.63
+  },
+  {
+    "code": "600236",
+    "name": "桂冠电力",
+    "changepercent": 2.629,
+    "trade": 9.76
+  },
+  {
+    "code": "300919",
+    "name": "中伟新材",
+    "changepercent": 2.621,
+    "trade": 29.36
+  },
+  {
+    "code": "601633",
+    "name": "长城汽车",
+    "changepercent": 2.618,
+    "trade": 12.15
+  },
+  {
+    "code": "600482",
+    "name": "中国动力",
+    "changepercent": 2.611,
+    "trade": 29.48
+  },
+  {
+    "code": "601828",
+    "name": "美凯龙",
+    "changepercent": 2.597,
+    "trade": 1.58
+  },
+  {
+    "code": "601958",
+    "name": "金钼股份",
+    "changepercent": 2.594,
+    "trade": 17.8
+  },
+  {
+    "code": "300596",
+    "name": "利安隆",
+    "changepercent": 2.588,
+    "trade": 40.03
+  },
+  {
+    "code": "600191",
+    "name": "华资实业",
+    "changepercent": 2.581,
+    "trade": 7.95
+  },
+  {
+    "code": "688569",
+    "name": "铁科轨道",
+    "changepercent": 2.539,
+    "trade": 19.79
+  },
+  {
+    "code": "688499",
+    "name": "利元亨",
+    "changepercent": 2.537,
+    "trade": 38.4
+  },
+  {
+    "code": "920011",
+    "name": "晨光电机",
+    "changepercent": 2.534,
+    "trade": 15.78
+  },
+  {
+    "code": "600787",
+    "name": "中储股份",
+    "changepercent": 2.523,
+    "trade": 4.47
+  },
+  {
+    "code": "001203",
+    "name": "大中矿业",
+    "changepercent": 2.515,
+    "trade": 15.49
+  },
+  {
+    "code": "601668",
+    "name": "中国建筑",
+    "changepercent": 2.51,
+    "trade": 4.9
+  },
+  {
+    "code": "601898",
+    "name": "中煤能源",
+    "changepercent": 2.488,
+    "trade": 14.42
+  },
+  {
+    "code": "000568",
+    "name": "泸州老窖",
+    "changepercent": 2.477,
+    "trade": 93.49
+  },
+  {
+    "code": "601186",
+    "name": "中国铁建",
+    "changepercent": 2.471,
+    "trade": 6.22
+  },
+  {
+    "code": "300609",
+    "name": "汇纳科技",
+    "changepercent": 2.468,
+    "trade": 17.85
+  },
+  {
+    "code": "600282",
+    "name": "南钢股份",
+    "changepercent": 2.418,
+    "trade": 4.66
+  },
+  {
+    "code": "002039",
+    "name": "黔源电力",
+    "changepercent": 2.418,
+    "trade": 20.33
+  },
+  {
+    "code": "600150",
+    "name": "中国船舶",
+    "changepercent": 2.417,
+    "trade": 37.72
+  },
+  {
+    "code": "600320",
+    "name": "振华重工",
+    "changepercent": 2.416,
+    "trade": 5.51
+  },
+  {
+    "code": "601512",
+    "name": "中新集团",
+    "changepercent": 2.408,
+    "trade": 7.23
+  },
+  {
+    "code": "000792",
+    "name": "盐湖股份",
+    "changepercent": 2.397,
+    "trade": 23.92
+  },
+  {
+    "code": "001259",
+    "name": "利仁科技",
+    "changepercent": 2.396,
+    "trade": 34.19
+  },
+  {
+    "code": "301550",
+    "name": "斯菱智驱",
+    "changepercent": 2.394,
+    "trade": 138.98
+  },
+  {
+    "code": "002832",
+    "name": "比音勒芬",
+    "changepercent": 2.388,
+    "trade": 33.02
+  },
+  {
+    "code": "600970",
+    "name": "中材国际",
+    "changepercent": 2.384,
+    "trade": 7.73
+  },
+  {
+    "code": "600653",
+    "name": "申华控股",
+    "changepercent": 2.362,
+    "trade": 1.3
+  },
+  {
+    "code": "688265",
+    "name": "南模生物",
+    "changepercent": 2.356,
+    "trade": 51.7
+  },
+  {
+    "code": "688629",
+    "name": "华丰科技",
+    "changepercent": 2.326,
+    "trade": 113.48
+  },
+  {
+    "code": "002422",
+    "name": "科伦药业",
+    "changepercent": 2.297,
+    "trade": 42.75
+  },
+  {
+    "code": "600346",
+    "name": "恒力石化",
+    "changepercent": 2.294,
+    "trade": 16.05
+  },
+  {
+    "code": "002245",
+    "name": "蔚蓝锂芯",
+    "changepercent": 2.281,
+    "trade": 10.76
+  },
+  {
+    "code": "601975",
+    "name": "招商南油",
+    "changepercent": 2.254,
+    "trade": 3.63
+  },
+  {
+    "code": "600706",
+    "name": "曲江文旅",
+    "changepercent": 2.251,
+    "trade": 6.36
+  },
+  {
+    "code": "688459",
+    "name": "哈铁科技",
+    "changepercent": 2.24,
+    "trade": 7.76
+  },
+  {
+    "code": "300579",
+    "name": "数字认证",
+    "changepercent": 2.234,
+    "trade": 30.66
+  },
+  {
+    "code": "601058",
+    "name": "赛轮轮胎",
+    "changepercent": 2.229,
+    "trade": 12.84
+  },
+  {
+    "code": "920069",
+    "name": "普昂医疗",
+    "changepercent": 2.224,
+    "trade": 30.33
+  },
+  {
+    "code": "920799",
+    "name": "艾融软件",
+    "changepercent": 2.207,
+    "trade": 30.57
+  },
+  {
+    "code": "600710",
+    "name": "苏美达",
+    "changepercent": 2.2,
+    "trade": 12.54
+  },
+  {
+    "code": "002557",
+    "name": "洽洽食品",
+    "changepercent": 2.189,
+    "trade": 22.41
+  },
+  {
+    "code": "300809",
+    "name": "华辰装备",
+    "changepercent": 2.186,
+    "trade": 25.24
+  },
+  {
+    "code": "688777",
+    "name": "中控技术",
+    "changepercent": 2.185,
+    "trade": 59.39
+  },
+  {
+    "code": "000550",
+    "name": "江铃汽车",
+    "changepercent": 2.179,
+    "trade": 17.35
+  },
+  {
+    "code": "601677",
+    "name": "明泰铝业",
+    "changepercent": 2.164,
+    "trade": 13.69
+  },
+  {
+    "code": "000929",
+    "name": "兰州黄河",
+    "changepercent": 2.159,
+    "trade": 6.15
+  },
+  {
+    "code": "600131",
+    "name": "国网信通",
+    "changepercent": 2.158,
+    "trade": 13.73
+  },
+  {
+    "code": "002480",
+    "name": "新筑股份",
+    "changepercent": 2.158,
+    "trade": 5.68
+  },
+  {
+    "code": "600499",
+    "name": "科达制造",
+    "changepercent": 2.136,
+    "trade": 12.91
+  },
+  {
+    "code": "600734",
+    "name": "*ST实达",
+    "changepercent": 2.113,
+    "trade": 1.45
+  },
+  {
+    "code": "688009",
+    "name": "中国通号",
+    "changepercent": 2.103,
+    "trade": 5.34
+  },
+  {
+    "code": "920571",
+    "name": "国航远洋",
+    "changepercent": 2.101,
+    "trade": 7.29
+  },
+  {
+    "code": "600568",
+    "name": "ST中珠",
+    "changepercent": 2.098,
+    "trade": 1.46
+  },
+  {
+    "code": "603565",
+    "name": "中谷物流",
+    "changepercent": 2.096,
+    "trade": 13.64
+  },
+  {
+    "code": "688618",
+    "name": "三旺通信",
+    "changepercent": 2.096,
+    "trade": 21.43
+  },
+  {
+    "code": "601225",
+    "name": "陕西煤业",
+    "changepercent": 2.082,
+    "trade": 29.42
+  },
+  {
+    "code": "002415",
+    "name": "海康威视",
+    "changepercent": 2.037,
+    "trade": 37.07
+  },
+  {
+    "code": "603169",
+    "name": "兰石重装",
+    "changepercent": 2.026,
+    "trade": 7.05
+  },
+  {
+    "code": "301508",
+    "name": "中机认检",
+    "changepercent": 2.022,
+    "trade": 22.7
+  },
+  {
+    "code": "300843",
+    "name": "胜蓝股份",
+    "changepercent": 2.004,
+    "trade": 107.92
+  },
+  {
+    "code": "002727",
+    "name": "一心堂",
+    "changepercent": 1.996,
+    "trade": 13.8
+  },
+  {
+    "code": "601669",
+    "name": "中国电建",
+    "changepercent": 1.978,
+    "trade": 4.64
+  },
+  {
+    "code": "000795",
+    "name": "英洛华",
+    "changepercent": 1.967,
+    "trade": 11.92
+  },
+  {
+    "code": "601816",
+    "name": "京沪高铁",
+    "changepercent": 1.964,
+    "trade": 5.71
+  },
+  {
+    "code": "002323",
+    "name": "*ST雅博",
+    "changepercent": 1.961,
+    "trade": 1.04
+  },
+  {
+    "code": "688168",
+    "name": "安博通",
+    "changepercent": 1.931,
+    "trade": 29.03
+  },
+  {
+    "code": "300866",
+    "name": "安克创新",
+    "changepercent": 1.926,
+    "trade": 126.51
+  },
+  {
+    "code": "300360",
+    "name": "炬华科技",
+    "changepercent": 1.925,
+    "trade": 11.12
+  },
+  {
+    "code": "002232",
+    "name": "启明信息",
+    "changepercent": 1.923,
+    "trade": 15.9
+  },
+  {
+    "code": "600023",
+    "name": "浙能电力",
+    "changepercent": 1.901,
+    "trade": 5.36
+  },
+  {
+    "code": "600519",
+    "name": "贵州茅台",
+    "changepercent": 1.901,
+    "trade": 1561.12
+  },
+  {
+    "code": "002083",
+    "name": "孚日股份",
+    "changepercent": 1.894,
+    "trade": 8.07
+  },
+  {
+    "code": "300140",
+    "name": "节能环境",
+    "changepercent": 1.891,
+    "trade": 4.85
+  },
+  {
+    "code": "600028",
+    "name": "中国石化",
+    "changepercent": 1.887,
+    "trade": 5.94
+  },
+  {
+    "code": "000958",
+    "name": "电投产融",
+    "changepercent": 1.878,
+    "trade": 4.34
+  },
+  {
+    "code": "601006",
+    "name": "大秦铁路",
+    "changepercent": 1.867,
+    "trade": 4.91
+  },
+  {
+    "code": "000031",
+    "name": "大悦城",
+    "changepercent": 1.863,
+    "trade": 1.64
+  },
+  {
+    "code": "600486",
+    "name": "扬农化工",
+    "changepercent": 1.848,
+    "trade": 54.57
+  },
+  {
+    "code": "600559",
+    "name": "老白干酒",
+    "changepercent": 1.842,
+    "trade": 11.06
+  },
+  {
+    "code": "600885",
+    "name": "宏发股份",
+    "changepercent": 1.835,
+    "trade": 33.29
+  },
+  {
+    "code": "002431",
+    "name": "ST棕榈",
+    "changepercent": 1.835,
+    "trade": 1.11
+  },
+  {
+    "code": "002520",
+    "name": "日发精机",
+    "changepercent": 1.835,
+    "trade": 8.88
+  },
+  {
+    "code": "002929",
+    "name": "润建股份",
+    "changepercent": 1.829,
+    "trade": 45.09
+  },
+  {
+    "code": "601728",
+    "name": "中国电信",
+    "changepercent": 1.821,
+    "trade": 7.27
+  },
+  {
+    "code": "688561",
+    "name": "奇安信",
+    "changepercent": 1.808,
+    "trade": 38.3
+  },
+  {
+    "code": "603198",
+    "name": "迎驾贡酒",
+    "changepercent": 1.803,
+    "trade": 47.44
+  },
+  {
+    "code": "601965",
+    "name": "中国汽研",
+    "changepercent": 1.796,
+    "trade": 14.74
+  },
+  {
+    "code": "000800",
+    "name": "一汽解放",
+    "changepercent": 1.796,
+    "trade": 5.1
+  },
+  {
+    "code": "001396",
+    "name": "誉帆科技",
+    "changepercent": 1.794,
+    "trade": 23.83
+  },
+  {
+    "code": "601098",
+    "name": "中南传媒",
+    "changepercent": 1.793,
+    "trade": 11.92
+  },
+  {
+    "code": "601588",
+    "name": "北辰实业",
+    "changepercent": 1.786,
+    "trade": 1.14
+  },
+  {
+    "code": "002584",
+    "name": "西陇科学",
+    "changepercent": 1.781,
+    "trade": 8.57
+  },
+  {
+    "code": "600444",
+    "name": "国机通用",
+    "changepercent": 1.772,
+    "trade": 15.51
+  },
+  {
+    "code": "600528",
+    "name": "中铁工业",
+    "changepercent": 1.765,
+    "trade": 6.92
+  },
+  {
+    "code": "600057",
+    "name": "厦门象屿",
+    "changepercent": 1.757,
+    "trade": 5.79
+  },
+  {
+    "code": "601919",
+    "name": "中远海控",
+    "changepercent": 1.751,
+    "trade": 19.18
+  },
+  {
+    "code": "601766",
+    "name": "中国中车",
+    "changepercent": 1.747,
+    "trade": 6.99
+  },
+  {
+    "code": "600039",
+    "name": "四川路桥",
+    "changepercent": 1.746,
+    "trade": 8.74
+  },
+  {
+    "code": "600941",
+    "name": "中国移动",
+    "changepercent": 1.715,
+    "trade": 106.74
+  },
+  {
+    "code": "600886",
+    "name": "国投电力",
+    "changepercent": 1.712,
+    "trade": 16.04
+  },
+  {
+    "code": "600887",
+    "name": "伊利股份",
+    "changepercent": 1.701,
+    "trade": 34.68
+  },
+  {
+    "code": "603301",
+    "name": "振德医疗",
+    "changepercent": 1.69,
+    "trade": 77.63
+  },
+  {
+    "code": "920039",
+    "name": "国义招标",
+    "changepercent": 1.689,
+    "trade": 6.02
+  },
+  {
+    "code": "603112",
+    "name": "华翔股份",
+    "changepercent": 1.688,
+    "trade": 28.91
+  },
+  {
+    "code": "603268",
+    "name": "恒力重工",
+    "changepercent": 1.686,
+    "trade": 174.3
+  },
+  {
+    "code": "002726",
+    "name": "ST龙大",
+    "changepercent": 1.681,
+    "trade": 1.21
+  },
+  {
+    "code": "601328",
+    "name": "交通银行",
+    "changepercent": 1.678,
+    "trade": 9.09
+  },
+  {
+    "code": "600000",
+    "name": "浦发银行",
+    "changepercent": 1.671,
+    "trade": 11.56
+  },
+  {
+    "code": "600373",
+    "name": "中文传媒",
+    "changepercent": 1.669,
+    "trade": 6.09
+  },
+  {
+    "code": "000858",
+    "name": "五 粮 液",
+    "changepercent": 1.655,
+    "trade": 76.77
+  },
+  {
+    "code": "600585",
+    "name": "海螺水泥",
+    "changepercent": 1.642,
+    "trade": 17.95
+  },
+  {
+    "code": "002074",
+    "name": "国轩高科",
+    "changepercent": 1.635,
+    "trade": 21.14
+  },
+  {
+    "code": "601117",
+    "name": "中国化学",
+    "changepercent": 1.626,
+    "trade": 7.5
+  },
+  {
+    "code": "601618",
+    "name": "中国中冶",
+    "changepercent": 1.613,
+    "trade": 2.52
+  },
+  {
+    "code": "301487",
+    "name": "盟固利",
+    "changepercent": 1.613,
+    "trade": 16.38
+  },
+  {
+    "code": "600098",
+    "name": "广州发展",
+    "changepercent": 1.608,
+    "trade": 6.95
+  },
+  {
+    "code": "600279",
+    "name": "重庆港",
+    "changepercent": 1.604,
+    "trade": 3.8
+  },
+  {
+    "code": "601019",
+    "name": "山东出版",
+    "changepercent": 1.601,
+    "trade": 6.98
+  },
+  {
+    "code": "601083",
+    "name": "锦江航运",
+    "changepercent": 1.599,
+    "trade": 15.88
+  },
+  {
+    "code": "601928",
+    "name": "凤凰传媒",
+    "changepercent": 1.581,
+    "trade": 10.28
+  },
+  {
+    "code": "002877",
+    "name": "智能自控",
+    "changepercent": 1.577,
+    "trade": 6.44
+  },
+  {
+    "code": "688229",
+    "name": "博睿数据",
+    "changepercent": 1.549,
+    "trade": 65.55
+  },
+  {
+    "code": "601166",
+    "name": "兴业银行",
+    "changepercent": 1.539,
+    "trade": 20.45
+  },
+  {
+    "code": "920050",
+    "name": "爱伦医疗",
+    "changepercent": 1.536,
+    "trade": 30.4
+  },
+  {
+    "code": "301007",
+    "name": "德迈仕",
+    "changepercent": 1.535,
+    "trade": 23.15
+  },
+  {
+    "code": "002756",
+    "name": "永兴材料",
+    "changepercent": 1.527,
+    "trade": 31.92
+  },
+  {
+    "code": "000591",
+    "name": "太阳能",
+    "changepercent": 1.523,
+    "trade": 4.0
+  },
+  {
+    "code": "002461",
+    "name": "珠江啤酒",
+    "changepercent": 1.515,
+    "trade": 8.71
+  },
+  {
+    "code": "601601",
+    "name": "中国太保",
+    "changepercent": 1.501,
+    "trade": 32.46
+  },
+  {
+    "code": "920185",
+    "name": "贝特瑞",
+    "changepercent": 1.493,
+    "trade": 16.31
+  },
+  {
+    "code": "601088",
+    "name": "中国神华",
+    "changepercent": 1.493,
+    "trade": 52.34
+  },
+  {
+    "code": "001286",
+    "name": "陕西能源",
+    "changepercent": 1.49,
+    "trade": 10.22
+  },
+  {
+    "code": "300070",
+    "name": "碧水源",
+    "changepercent": 1.481,
+    "trade": 2.74
+  }
+]
